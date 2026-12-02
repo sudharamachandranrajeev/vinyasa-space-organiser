@@ -116,6 +116,21 @@ Each release also has `SHA256SUMS.txt`, a list of fingerprints to check the file
 <details>
 <summary><b>🐧 Linux</b></summary>
 
+**One command, to install or update** (Arch, Omarchy, Ubuntu, Debian, Fedora). Paste it in a terminal
+(on Omarchy: `Super + Enter`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/vinyasa-space-organiser/main/install-linux.sh | bash
+```
+
+It installs the few libraries Vinyasa needs (on Arch and Omarchy with `pacman`), downloads the newest
+release, checks it is not damaged (SHA-256), and adds Vinyasa to your app menu. Your password is asked
+once, for the libraries only. **To update, run the same line again**; your data is kept. To remove the
+app: `curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/vinyasa-space-organiser/main/install-linux.sh | bash -s -- --uninstall`. Prefer to read it first? It is
+[install-linux.sh](install-linux.sh).
+
+Or do it by hand:
+
 1. Open a terminal in the folder where the download landed.
 2. Unpack it and run the installer as your normal user (not `sudo`):
    ```sh
